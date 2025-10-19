@@ -1,3 +1,10 @@
+( this is the size 2 title)
+## Template Class
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| R1  | C1  |	
+| R2  | C2  |
+
 # Abstract Classes:
 ## Template Class
 | Responsibility  | Collaborator |
@@ -11,9 +18,9 @@
 | represent anyone logging into app | C1  |
 | stores the device id to log in (ANDROID_ID) |  | // 01.07.01
 
+// do we really need this?
 ## List Class
 | Responsibility | Collaborator |
-| ------------- | ------------- |
 | update the database |  |
 | stores a list of a specific class |  |
 | remove element from list and db |  |
@@ -29,21 +36,36 @@
 | Accept/Decline lottery selection |  |
 | Remove itself from the app |  |
 | Store history of events registered for, and regardless if they were selected or not |  |
+| stores a notification list, if not muted |  | 
 
 ## EntrantList
 // subclass of list
 | Responsibility | Collaborator |
 | ------------- | ------------- |
-| lottery sample a valid set of its list | Event |
-| holds the entrants for a specific event |  |
+| Hold all entrants that have interacted with a specific event | Event |
+| Notify all entrants param: notification object |  |
+| add and remove entrants from the list  |  | 
 
-## WaitingList Class
-// subclass of list, what is its relation to EntrantList (if there is one)
-// maybe has some way to identify if the entrant is accepted, declined, waiting etc..
+## WaitingList 
+// subclass of EntrantList
 | Responsibility | Collaborator |
 | ------------- | ------------- |
 | lottery sample a valid set of its list | Event |
-| holds the entrants for a specific event |  |
+
+## InviteList
+// subclass of EntrantList
+| Responsibility | Collaborator |
+| ------------- | ------------- |
+| represents invited entrants for an event |  EntrantList |
+| if they accept transfer to EnrolledList |  EnrolledList |
+
+
+## CancelledList 
+// subclass of EntrantList
+| Responsibility | Collaborator |
+| ------------- | ------------- |
+| Store entrants that have left the waiting list or did not sign up | Entrant List |
+
 
 // should we store geo location here
 ## Profile 
@@ -55,20 +77,26 @@
 | Store optional phone #  |  |
 | able to be deleted from the db |  | // 01.05.01
 
+
+
+
+
+
+
 ## Event
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | represents itself (criteria, guidelines, and selection process) // 01.05.05 |  |	
 | attached to certain tags to filter by interests | |
 | attached to certain dates/times to filter by availability | |
-
-
+| store organizer for special permissions |  |
+| stores an EntrantList, InviteList, CanceledList, EnrolledList |  |
 
 ## EventsList
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| able to be filtered based off availability and interest |  | // 01.01.04 this should be difficult needs many toggles and filters |  |
-| // we need some way to have the entrant able to see the registered and not singed up events // 01.02.03 (history) |  |
+| able to be filtered based off availability and interest / 01.01.04 this should be difficult needs many toggles and filters|  |
+| user event history |  |
 
 
 ## EventFragment
@@ -80,60 +108,73 @@
 | Has button to display QR code for event | |
 | Has button to join/leave waitlist | | 
 | displays the stats (number on waitlist |  | // 01.05.04
-| Has a button to sign up if selected? |  | //01.06.02 This one seems confusing but I think it is analogous to having 2 ways have doing the same thing, accepting invite, or going to page an signing up maybe
+| Has a button to sign up if selected |  | //01.06.02 This one seems confusing but I think it is analogous to having 2 ways have doing the same thing, accepting invite, or going to page an signing up maybe
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 // US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event.
-// where the hell are these notifications/ where are they stored/ how are they seen, like this do me means that they are able to be accepted from the notification itself not through the event page
-## Notification
+// where the hell are these notifications/ where are they stored/ how are they seen, like this do me means that they are able to be accepted from the notification itself not through the event page	
+
+
+## TextNotification
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-|  Represents self (includes a message, event, and if it’s an invite to event) | NotificationList |	
-|   | Event |
-| // could be wrong, but could have function to notify given a notificationList or EntrantList |  |
+|  Represents self (includes a message, event, sender, date and time) |  Event | 
+
+
+// Subclass of TextNotification that adds accept/decline buttons
+## LotteryNotification
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Have accept and Decline buttons  | NotificationList |	
+| Notify/modify lists that have changed with accepting/declining | Event |
+|  | InviteList |
+|  | EnrolledList |
+|  | CancelledList |
 
 
 ## NotificationList
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-|  Store notifications (objects)  | Notification |	
-|   |  |
-
-
-
-
-
-
-
+|  Store notifications (objects) | Notification |	
+|  //low risk sort notifications | User |
 
 
 
 # Organizer Classes:
 // Do we need QR class??? Need to research
 
-Subclass of User
-## Organizer Class
+// Subclass of Entrant
+## Organizer
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Manage events | C1  |	
-| View events | C2  |
-| View entrant signup location | C3 | 
-| Send notifications to entrants (enrolled, cancelled, waiting) | C4|
+| Manage their created events | Events |	
+| View entrant signup location | EventsList | 
+| Send notifications to entrants (enrolled, cancelled, waiting) | Profile |
 | Select winners of lottery | C5 |
 | View list of selected entrants | C6 |
 | View list of entrants who cancelled invite (or invite was cancelled) | C7 | 
 | View list of entrants who are enrolled in event | C8 |
 | Cancel invite to entrants who were selected but not enrolled | C9 |
 | Export enrolled user list to CSV format | C10 |
-
-
-## Notification Class
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Stores a list of users  | Administrator can see notifications  |	
-| ability to notify all users in list  | C2  |
-| stores the text to notify users|  |
-| // how do we add logs for all notifications in the db |  |
+| Store a profile object  |  |
+| Store preference of muting/unmuting notifications | | 
+| Join/leave a waitlist  | |	
+| Accept/Decline lottery selection |  |
+| Remove itself from the app |  |
+| Store history of events registered for, and regardless if they were selected or not |  |
 
 
 ## Poster Class
@@ -143,16 +184,20 @@ Subclass of User
 | ability to be updated, and stores the previous poster // or not have a backlog |  |
 
 
+// do we need this?
 ## EventView Class
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Display the event | EntrantList |
 |  | 
 
-## Notification Class
+// WE NEED A CREATENEWEVENT class
+// can we just make this the default attributes to be displayed of the Event, and as its filled up it reflects that on the view
+## CreateNewEvent Class
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-Administrator Classes:
+
+# Administrator Classes:
 //Subclass of User 
 ## Administrator Class
 | Responsibility  | Collaborator |
