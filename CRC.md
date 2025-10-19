@@ -13,6 +13,7 @@
 
 ## List Class
 | Responsibility | Collaborator |
+| ------------- | ------------- |
 | update the database |  |
 | stores a list of a specific class |  |
 | remove element from list and db |  |
