@@ -5,34 +5,52 @@
 | R1  | C1  |	
 | R2  | C2  |
 
-# Abstract Classes:
+# Abstract Class
 
 ## User Class
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| represent anyone logging into app | C1  |
-| stores the device id to log in (ANDROID_ID) |  | // 01.07.01
+| Has a Profile object that stores everything about the user including unique device id, delete self from app | Profile | // 01.07.01
+| Can view events to join | EventsList | 
+| Join/Leave a waitlist | WaitingList |
+| Get notifications about events | TextNotification |
+| Can view all notifications recieved | NotificationList |
+| Can accept/decline lottery invites for events | LotteryNotification |
+| Store event registry history, regardless of if selected or not | PastEventsList |
 
-// do we really need this?
+
+# Subclasses of Users
+
+## Organizer
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Has a profile and can do whatever a regular user can do | User, Profile |
+| Manage their created events | Events |	
+| View entrant signup location | EventsList | 
+| Send notifications to entrants (enrolled, cancelled, waiting) | TextNotification |
+| Select winners of lottery, cancel invite to entrants who were selected but not enrolled | InviteList |
+| View list of selected entrants | EntrantList |
+| View list of entrants who cancelled invite (or invite was cancelled) | CancelledList | 
+| View list of entrants who are enrolled in event, export final list in CSV format | EnrolledList |
+
+
+## Administrator Class
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Has a profile and can do everything a regular user can do | User, Profile |
+| Can manage and create events | Organizer |
+| remove events, profiles and images, organizer  | Events |	
+| review logs of all notifications | Poster |
+|  | Notification |
+
+
+// do we really need this? NEED TO WORK ON STILL
 ## List Class
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| update the database |  |
-| stores a list of a specific class |  |
-| remove element from list and db |  |
+| update the database and screen |  |
 
-# Entrant Classes:
 
-## Entrant
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Store a profile object  | Profile  |
-| Store preference of muting/unmuting notifications | EventsList | 
-| Join/leave a waitlist  | |	
-| Accept/Decline lottery selection |  |
-| Remove itself from the app |  |
-| Store history of events registered for, and regardless if they were selected or not |  |
-| stores a notification list, if not muted |  | 
 
 ## EntrantList
 // subclass of list
@@ -42,11 +60,6 @@
 | Notify all entrants param: notification object |  |
 | add and remove entrants from the list  |  | 
 
-## WaitingList 
-// subclass of EntrantList
-| Responsibility | Collaborator |
-| ------------- | ------------- |
-| lottery sample a valid set of its list | Event |
 
 ## InviteList
 // subclass of EntrantList
@@ -67,16 +80,7 @@
 ## Profile 
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Store user device ID  | Entrant |	
-| Store user name  |  |
-| Store user email  |  |
-| Store optional phone #  |  |
-| able to be deleted from the db |  | // 01.05.01
-
-
-
-
-
+| Store user device ID, username, email, optional phone number, geographical data, able to be deleted from database along with User  | User | // 01.05.01
 
 
 ## Event
@@ -95,15 +99,17 @@
 | user event history |  |
 
 
+## PastEventsList
+| Responsibility | Collaborator |
+| -------------- | ------------ |
+| Shows user's past events they signed up for | EventsList, User |
+
 ## EventFragment
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Appears when event is clicked from list | EventList |
-| Sign up for event using button | Event |	
-| Display wait list count | QR??  |
-| Has button to display QR code for event | |
-| Has button to join/leave waitlist | | 
-| displays the stats (number on waitlist |  | // 01.05.04
+| Sign up/leave waitlist, display number of people/waitlist | Event | // 01.06.04
+| Has button to display QR code for event, display wait list count | QR |
 | Has a button to sign up if selected |  | //01.06.02 This one seems confusing but I think it is analogous to having 2 ways have doing the same thing, accepting invite, or going to page an signing up maybe
 
 
@@ -127,7 +133,7 @@
 ## TextNotification
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-|  Represents self (includes a message, event, sender, date and time) |  Event | 
+|  Represents self (includes a message, event, sender, date and time) | Event | 
 
 
 // Subclass of TextNotification that adds accept/decline buttons
@@ -151,26 +157,6 @@
 
 # Organizer Classes:
 // Do we need QR class??? Need to research
-
-// Subclass of Entrant
-## Organizer
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Manage their created events | Events |	
-| View entrant signup location | EventsList | 
-| Send notifications to entrants (enrolled, cancelled, waiting) | Profile |
-| Select winners of lottery |  |
-| View list of selected entrants |  |
-| View list of entrants who cancelled invite (or invite was cancelled) |  | 
-| View list of entrants who are enrolled in event |  |
-| Cancel invite to entrants who were selected but not enrolled |  |
-| Export enrolled user list to CSV format |  |
-| Store a profile object  |  |
-| Store preference of muting/unmuting notifications | | 
-| Join/leave a waitlist  | |	
-| Accept/Decline lottery selection |  |
-| Remove itself from the app |  |
-| Store history of events registered for, and regardless if they were selected or not |  |
 
 
 ## Poster Class
@@ -196,10 +182,4 @@
 
 # Administrator Classes:
 //Subclass of User 
-## Administrator Class
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| remove events, profiles and images, organizer  | Events |	
-| browse events, profiles and images | User/Organizer (subclass) |
-| review logs of all notifications | Poster |
-|  | Notification |
+
