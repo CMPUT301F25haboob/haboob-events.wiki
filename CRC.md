@@ -6,11 +6,6 @@
 | R2  | C2  |
 
 # Abstract Classes:
-## Template Class
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| R1  | C1  |	
-| R2  | C2  |
 
 ## User Class
 | Responsibility  | Collaborator |
@@ -20,7 +15,8 @@
 
 // do we really need this?
 ## List Class
-| Responsibility | Collaborator |
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
 | update the database |  |
 | stores a list of a specific class |  |
 | remove element from list and db |  |
@@ -192,7 +188,8 @@
 |  | 
 
 // WE NEED A CREATENEWEVENT class
-// can we just make this the default attributes to be displayed of the Event, and as its filled up it reflects that on the view
+// This will inherit from the Event class but will have some unique buttons
+// Once created, this should just create a new Event object (so this class should just be a channel for organizers to create new events)
 ## CreateNewEvent Class
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
