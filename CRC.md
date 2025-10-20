@@ -159,12 +159,12 @@
 | Manage their created events | Events |	
 | View entrant signup location | EventsList | 
 | Send notifications to entrants (enrolled, cancelled, waiting) | Profile |
-| Select winners of lottery | C5 |
-| View list of selected entrants | C6 |
-| View list of entrants who cancelled invite (or invite was cancelled) | C7 | 
-| View list of entrants who are enrolled in event | C8 |
-| Cancel invite to entrants who were selected but not enrolled | C9 |
-| Export enrolled user list to CSV format | C10 |
+| Select winners of lottery |  |
+| View list of selected entrants |  |
+| View list of entrants who cancelled invite (or invite was cancelled) |  | 
+| View list of entrants who are enrolled in event |  |
+| Cancel invite to entrants who were selected but not enrolled |  |
+| Export enrolled user list to CSV format |  |
 | Store a profile object  |  |
 | Store preference of muting/unmuting notifications | | 
 | Join/leave a waitlist  | |	
