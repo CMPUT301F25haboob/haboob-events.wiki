@@ -179,10 +179,14 @@
 | display of the map | Map |
 
 ## EventListFragment
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
 | Display a list of Events | EventList |
 | if clicked then changes to that EventFragment | EventFragment |
 
 ## UserFrament
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
 | displays all pertinent information about the user to be updated | User |
 
 
