@@ -9,11 +9,14 @@ Here is the general flow of the app, starting with the login page:
 | Login Page | Viewing Events |
 |:-----------:|:-----------:|
 | ![Bottom](https://github.com/CMPUT301F25haboob/haboob-events/blob/main/Figma_pics/entrant_1.png?raw=true) | ![Top](https://github.com/CMPUT301F25haboob/haboob-events/blob/main/Figma_pics/entrant_2.png?raw=true) |
+_Note that clicking settings brings you to the settings fragment_
 
 
-
-
-Here's the general 
+Here's the general flow of creating an event:
+| Login Page | Viewing Events |
+|:-----------:|:-----------:|
+| ![Bottom](https://github.com/CMPUT301F25haboob/haboob-events/blob/main/Figma_pics/event_creation.png?raw=true) | ![Top](https://github.com/CMPUT301F25haboob/haboob-events/blob/main/Figma_pics/entrant_2.png?raw=true) |
+_Note that clicking settings brings you to the settings fragment_
 
 
 
