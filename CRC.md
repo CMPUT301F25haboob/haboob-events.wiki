@@ -1,5 +1,3 @@
-# Abstract Class
-
 ## User
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
@@ -10,12 +8,10 @@
 | Can view all notifications recieved | NotificationList |
 | Can accept/decline lottery invites for events | LotteryNotification |
 | Store event registry history, regardless of if selected or not | PastEventsList |
-***
-
-
-# Subclasses of Users
 
 ## Organizer
+- Super Class: User
+
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Has a profile and can do whatever a regular user can do | User, Profile |
@@ -29,13 +25,15 @@
 
 
 ## Administrator
+- Super Class: Organizer
+
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Has a profile and can do everything a regular user can do | User, Profile |
 | Can manage and create events | Organizer |
 | remove events, profiles and images, organizer  | Events |	
 | review logs of all notifications | AllNotificationsList |
-***
+
 
 ## Profile 
 | Responsibility  | Collaborator |
@@ -43,7 +41,7 @@
 | Store user device ID, username, email, optional phone number, geographical data, able to be deleted from database along with user | User | // 01.05.01
 
 
-# Object-List Classes
+# Object-List/Collection Classes
 
 ## EntrantList
 | Responsibility | Collaborator |
@@ -51,19 +49,35 @@
 | Hold all entrants that have interacted with a specific event | Event, Entrant |
 | Notify all entrants about their lottery status | TextNotification, Entrant |
 
+## WaitingList
+- Super Class: EntrantList
+
+| Responsibility | Collaborator |
+| ------------- | ------------- |
+| Represents invited entrants applying for lottery | EntrantList, Event |
+| Select a specified number of entrants to have won the lottery | EntrantList, Event |
 
 ## InviteList
-// subclass of EntrantList
+- Super Class: EntrantList
+
 | Responsibility | Collaborator |
 | ------------- | ------------- |
 | Represents invited entrants selected by lottery for an event | EntrantList, Event |
 
 
 ## CancelledList 
-// subclass of EntrantList
+- Super Class: EntrantList
+
 | Responsibility | Collaborator |
 | ------------- | ------------- |
 | Store entrants that have left the waiting list or did not sign up | EntrantList, Event |
+
+## EnrolledList 
+- Super Class: EntrantList
+
+| Responsibility | Collaborator |
+| ------------- | ------------- |
+| Store entrants that have signed up and accepted their invite | EntrantList, InviteList, Event |
 
 
 ## EventTagsList
@@ -91,6 +105,7 @@
 | Stores all notifications sent by organizers | TextNotification, Organizer, Entrant |
 | Administrator can see all notifications sent by all organizers | TextNotification, Organizer, Entrant, Administrator|
 
+
 ## NotificationList
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
@@ -98,7 +113,7 @@
 ***
 
 
-# Other
+# Main Models
 ## Event
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
@@ -107,12 +122,6 @@
 | Stores lists of users who signed up for the lottery/got selected/cancelled/enrolled | EntrantList, InviteList, CancelledList, EnrolledList |
 
 
-## EventFragment
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Appears when event is clicked from list | EventList |
-| Sign up/leave waitlist, display number of people/waitlist | Event, EntrantList | // 01.06.04, 01.06.02
-| Has button to display QR code for event, display wait list count | QRCode |
 
 ## QRCode
 | Responsibility | Collaborator |
@@ -136,5 +145,15 @@
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Subclass of TextNotification that adds accept/decline button, shown to user's notifications list| TextNotification, NotificationList | // 01.05.02
-| Notify/modify lists that have changed with accepting/declining | Event, EnrolledList, CancelledList | 	
+| Notify/modify lists that have changed with accepting/declining | Event, InviteList, EnrolledList, CancelledList | 	
 
+
+***
+# Views
+
+## EventFragment
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Appears when event is clicked from list | EventList |
+| Sign up/leave waitlist, display number of people/waitlist | Event, EntrantList | // 01.06.04, 01.06.02
+| Has button to display QR code for event, display wait list count | QRCode |
