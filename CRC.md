@@ -6,7 +6,7 @@
 | Has a Profile object that stores everything about the user including unique device id (by device)| Profile | // 01.07.01
 | can update or delete profile | Profile |
 | Can view events to join | EventsList | 
-| Join/Leave a waitlist | WaitingList |
+| Join/Leave a waitlist | WaitingList, Event |
 | Get notifications about events | TextNotification |
 | Can view all notifications recieved | NotificationList |
 | Can accept/decline lottery invites for events | LotteryNotification |
@@ -24,11 +24,12 @@
 | Manage their created events | Events, EventsList |	
 | Can set/update poster for event | Poster |
 | View entrant signup location and list of selected entrants | EntrantsList | 
-| Send notifications to entrants (enrolled, cancelled, waiting, invited) | TextNotification, LotteryNotification, Event |
-| Select winners of lottery, cancel invite to entrants who were selected but not enrolled | Event |
-| View list of entrants who are invited | Event | 
-| View list of entrants who cancelled invite (or invite was cancelled) | Event | 
-| View list of entrants who are enrolled in event, export final list in CSV format | EnrolledList |
+| Send notifications to entrants (enrolled, cancelled, waiting, invited) | TextNotification, LotteryNotification, Event, EntrantList, InviteList, CancelledList, EnrolledList, WaitingList |
+| Select winners of lottery and cancel invite to entrants who were selected but not enrolled | Event, EntrantList, InviteList, CancelledList, EnrolledList, WaitingList |
+| View list of entrants who are invited | Event, InvitedList | 
+| View list of entrants who are on waitingList| Event, WaitingList | 
+| View list of entrants who cancelled invite (or invite was cancelled) | Event, CancelledList | 
+| View list of entrants who are enrolled in event, export final list in CSV format | Event, EnrolledList |
 
 
 ## Administrator
@@ -58,12 +59,12 @@
 | stores a QR code | QRCode |
 | stores a poster image | Poster |
 | add a member who enrolled | InviteList, EnrolledList |
-| stores a map | Map |
+| stores a map if geolocation requirements need it | Map |
 
 ## Map
 | Responsibility | Collaborator |
 | -------------- | ------------ |
-| represent itself/ stores the Geo-location of all entrants for an event | Event |
+| represent itself/ stores the Geo-location of entrants for an EntrantList | Event, EntratnList |
 
 
 ## QRCode
@@ -172,6 +173,16 @@
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Appears when event is clicked from list | EventList |
+| Displays all of its own information | Event |
 | Sign up/leave waitlist, display number of people/waitlist | Event, EntrantList | // 01.06.04, 01.06.02
 | Has button to display QR code for event, display wait list count | QRCode |
 | display of the map | Map |
+
+## EventListFragment
+| Display a list of Events | EventList |
+| if clicked then changes to that EventFragment | EventFragment |
+
+## UserFrament
+| displays all pertinent information about the user to be updated | User |
+
+
