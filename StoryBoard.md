@@ -1,4 +1,10 @@
-Welcome to our storyboard! We'll start off with the flow of an **entrant:**
+# Welcome to our storyboard! 
+
+We have decided to use the same UI fragments for the app regardless of entrant, organizer, or admin user status.
+However, certain fragments will have extra buttons!
+For example, an organizer has the ability to create new events, where an entrant does not. 
+
+We'll start off with the flow of an **entrant:**
 
 | **Entrant - Entry Point** | Entrant - 2 |
 |:-----------:|:-----------:|
@@ -7,6 +13,7 @@ Welcome to our storyboard! We'll start off with the flow of an **entrant:**
 
 
 
+Here's the general 
 
 
 
