@@ -13,7 +13,7 @@ _Note that clicking the settings gear brings you to the settings fragment_
 
 
 Here's the general flow of creating an event:
-| Login Page | 
+| Creating Events | 
 |:-----------:|
 | ![Bottom](https://github.com/CMPUT301F25haboob/haboob-events/blob/main/Figma_pics/event_creation.png?raw=true) |
 
