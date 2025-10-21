@@ -17,7 +17,10 @@ Here's the general flow of creating an event:
 |:-----------:|
 | ![Bottom](https://github.com/CMPUT301F25haboob/haboob-events/blob/main/Figma_pics/event_creation.png?raw=true) |
 
-
+Here's the flow of using an admin settings:
+| Accessing admin settings | 
+|:-----------:|
+| ![Bottom](https://github.com/CMPUT301F25haboob/haboob-events/blob/main/Figma_pics/admin_settings.png?raw=true) |
 
 
 
