@@ -48,22 +48,22 @@
 ## EntrantList
 | Responsibility | Collaborator |
 | ------------- | ------------- |
-| Hold all entrants that have interacted with a specific event | Event |
-| Notify all entrants about their lottery status | TextNotification |
+| Hold all entrants that have interacted with a specific event | Event, Entrant |
+| Notify all entrants about their lottery status | TextNotification, Entrant |
 
 
 ## InviteList
 // subclass of EntrantList
 | Responsibility | Collaborator |
 | ------------- | ------------- |
-| Represents invited entrants selected by lottery for an event | EntrantList |
+| Represents invited entrants selected by lottery for an event | EntrantList, Event |
 
 
 ## CancelledList 
 // subclass of EntrantList
 | Responsibility | Collaborator |
 | ------------- | ------------- |
-| Store entrants that have left the waiting list or did not sign up | Entrant List |
+| Store entrants that have left the waiting list or did not sign up | EntrantList, Event |
 
 
 ## EventTagsList
@@ -89,6 +89,7 @@
 | Responsibility | Collaborator |
 | -------------- | ------------ |
 | Stores all notifications sent by organizers | TextNotification, Organizer, Entrant |
+| Administrator can see all notifications sent by all organizers | TextNotification, Organizer, Entrant, Administrator|
 
 ## NotificationList
 | Responsibility  | Collaborator |
@@ -110,7 +111,7 @@
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Appears when event is clicked from list | EventList |
-| Sign up/leave waitlist, display number of people/waitlist | Event | // 01.06.04, 01.06.02
+| Sign up/leave waitlist, display number of people/waitlist | Event, EntrantList | // 01.06.04, 01.06.02
 | Has button to display QR code for event, display wait list count | QRCode |
 
 ## QRCode
