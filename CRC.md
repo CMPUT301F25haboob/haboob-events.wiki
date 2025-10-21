@@ -3,7 +3,7 @@
 ## User
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Has a Profile object that stores everything about the user including unique device id (by device), delete self from app | Profile | // 01.07.01
+| Has a Profile object that stores everything about the user including unique device id (by device)| Profile | // 01.07.01
 | can update or delete profile | Profile |
 | Can view events to join | EventsList | 
 | Join/Leave a waitlist | WaitingList |
