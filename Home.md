@@ -1,37 +1,40 @@
-Welcome to the haboob-events wiki!
+# 🌪️ Welcome to the **Haboob-Events Wiki**
 
-This is where we will store the story boards, and crc for project 1
+This is where we store the **storyboards** and **CRC (Class-Responsibility-Collaborator)** diagrams for **Project 1**.
 
-# Terminology:
+---
 
-General Entrant Flow:
+## 🧭 Terminology & Flow Overview
 
-User joins waitList. 
+### General Entrant Flow
 
-**waitList** : The list containing users waiting for the lottery to happen.
+1. **User joins the `waitList`.**
 
-Lottery happens!
+   > **waitList** — The list of entrants waiting for the lottery to occur.
 
-if entrant **was** selected: 
-- entrant is added to inviteList.
-- inviteList entrants are notified of selection, are able to **accept** or **cancel** the invitation, 
-_note that inviteList should be capped at event capacity_
+2. 🎲 **Lottery happens!**
 
-- entrant is removed from waitList upon invitation
-- on acceptance they are added to **enrolledList**
-- on cancellation they are added to cancelledList
+---
 
------> if someone cancels from the invite list:
-         
-- another entrant from the waiting list is invited to the invite list
+### ✅ If the entrant *was selected*:
 
+- ➕ Added to the **`inviteList`**  
+- 📢 Entrant is notified and can **accept** or **cancel** the invitation  
+  > _Note: the `inviteList` should be capped at event capacity._  
+- ❌ Removed from **`waitList`** upon invitation  
+- 🟢 On **acceptance**, moved to **`enrolledList`**  
+- 🔴 On **cancellation**, moved to **`cancelledList`**
 
+> 💡 **If someone cancels from the invite list:**  
+> Another entrant from the **`waitList`** is invited to join the **`inviteList`**.
 
-if entrant **was NOT** selected:
-- entrant stays in waitList.
+---
 
+### 🚫 If the entrant *was not selected*:
 
+- Remains in the **`waitList`** for future lotteries.
 
+---
 
-
-
+**Last updated:** _November 2025_  
+**Maintainers:** Team Haboob Events 🌪️
