@@ -20,8 +20,10 @@ _note that inviteList should be capped at event capacity_
 - entrant is removed from waitList upon invitation
 - on acceptance they are added to **enrolledList**
 - on cancellation they are added to cancelledList
+
 -----> if someone cancels from the invite list:
-         - another entrant from the waiting list is invited to the invite list
+         
+- another entrant from the waiting list is invited to the invite list
 
 
 
