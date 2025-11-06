@@ -14,7 +14,16 @@ Lottery happens!
 
 if entrant **was** selected: 
 - entrant is added to inviteList.
-- inviteList entrants are notified of selection, asked to accept, on acceptance they are added to enrolledList AND removed from waitList
+- inviteList entrants are notified of selection, are able to **accept** or **cancel** the invitation
+_note that inviteList should be capped at event capacity_
+
+- entrant is removed from waitList upon invitation
+- on acceptance they are added to **enrolledList**
+- on cancellation they are added to cancelledList
+-----> if someone cancels from the invite list:
+         - another entrant from the waiting list is invited to the invite list
+
+
 
 if entrant **was NOT** selected:
 - entrant stays in waitList.
