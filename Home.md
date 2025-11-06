@@ -14,7 +14,7 @@ Lottery happens!
 
 if entrant **was** selected: 
 - entrant is added to inviteList.
-- inviteList entrants are notified of selection, are able to **accept** or **cancel** the invitation
+- inviteList entrants are notified of selection, are able to **accept** or **cancel** the invitation, 
 _note that inviteList should be capped at event capacity_
 
 - entrant is removed from waitList upon invitation
