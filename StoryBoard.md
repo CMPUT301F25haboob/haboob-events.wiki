@@ -22,5 +22,135 @@ Here's the flow of using an admin settings:
 |:-----------:|
 | ![Bottom](https://github.com/CMPUT301F25haboob/haboob-events/blob/main/Figma_pics/screenshot-2025-10-21_16-35-26.png?raw=true) |
 
+Here's our current progress:
 
+Entrant Stuff:
+<table>
+  <thead>
+    <tr>
+      <th style="padding: 10px; text-align: center; font-weight: bold;">Login Page</th>
+      <th style="padding: 10px; text-align: center; font-weight: bold;">Viewing Events (Main)</th>
+      <th style="padding: 10px; text-align: center; font-weight: bold;">Profile Details</th>
+      <th style="padding: 10px; text-align: center; font-weight: bold;">Event Details</th>
+      <th style="padding: 10px; text-align: center; font-weight: bold;">Joining Waitlist</th>
+      <th style="padding: 10px; text-align: center; font-weight: bold;">QR Code (Through Share Button)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: none; padding: 10px;">
+        <img 
+          src="https://github.com/CMPUT301F25haboob/haboob-events/blob/67aad7b62da49650506be26ea62e3e0b24e4df1e/Figma_pics/current_login.png" 
+          alt="Login Page" 
+          style="width: 150px; height: 300px; object-fit: cover;" 
+        />
+      </td>
+      <td style="border: none; padding: 10px;">
+        <img 
+          src="https://github.com/CMPUT301F25haboob/haboob-events/blob/dev/Figma_pics/current_main_page.png" 
+          alt="Viewing Events Main Page" 
+          style="width: 150px; height: 300px; object-fit: cover;" 
+        />
+      </td>
+      <td style="border: none; padding: 10px;">
+        <img 
+          src="https://github.com/CMPUT301F25haboob/haboob-events/blob/67aad7b62da49650506be26ea62e3e0b24e4df1e/Figma_pics/current_profile.png" 
+          alt="Event Details Page" 
+          style="width: 150px; height: 300px; object-fit: cover;" 
+        />
+      </td>
+      <td style="border: none; padding: 10px;">
+        <img 
+          src="https://github.com/CMPUT301F25haboob/haboob-events/blob/67aad7b62da49650506be26ea62e3e0b24e4df1e/Figma_pics/current_event_page.png" 
+          alt="Login Page" 
+          style="width: 150px; height: 300px; object-fit: cover;" 
+        />
+      </td>
+      <td style="border: none; padding: 10px;">
+        <img 
+          src="https://github.com/CMPUT301F25haboob/haboob-events/blob/67aad7b62da49650506be26ea62e3e0b24e4df1e/Figma_pics/current_event%20waitlist.png" 
+          alt="Viewing Events Main Page" 
+          style="width: 150px; height: 300px; object-fit: cover;" 
+        />
+      </td>
+      <td style="border: none; padding: 10px;">
+        <img 
+          src="https://github.com/CMPUT301F25haboob/haboob-events/blob/67aad7b62da49650506be26ea62e3e0b24e4df1e/Figma_pics/current_qr%20code.png" 
+          alt="Viewing Events Main Page" 
+          style="width: 150px; height: 300px; object-fit: cover;" 
+        />
+    </tr>
+  </tbody>
+</table>
 
+Organizer Stuff:
+<table>
+  <thead>
+    <tr>
+      <th style="padding: 10px; text-align: center; font-weight: bold;">Organizer Home Page</th>
+      <th style="padding: 10px; text-align: center; font-weight: bold;">Event Options (Upon Selecting Specific Event)</th>
+      <th style="padding: 10px; text-align: center; font-weight: bold;">Event List Info</th>
+      <th style="padding: 10px; text-align: center; font-weight: bold;">Creating Event</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: none; padding: 10px;">
+        <img 
+          src="https://github.com/CMPUT301F25haboob/haboob-events/blob/67aad7b62da49650506be26ea62e3e0b24e4df1e/Figma_pics/current_organizer_events_page.png" 
+          alt="Login Page" 
+          style="width: 150px; height: 300px; object-fit: cover;" 
+        />
+      </td>
+      <td style="border: none; padding: 10px;">
+        <img 
+          src="https://github.com/CMPUT301F25haboob/haboob-events/blob/67aad7b62da49650506be26ea62e3e0b24e4df1e/Figma_pics/current_organizer_event_options.png" 
+          alt="Viewing Events Main Page" 
+          style="width: 150px; height: 300px; object-fit: cover;" 
+        />
+      </td>
+      <td style="border: none; padding: 10px;">
+        <img 
+          src="https://github.com/CMPUT301F25haboob/haboob-events/blob/67aad7b62da49650506be26ea62e3e0b24e4df1e/Figma_pics/current_view_lists.png" 
+          alt="Event Details Page" 
+          style="width: 150px; height: 300px; object-fit: cover;" 
+        />
+      </td>
+      <td style="border: none; padding: 10px;">
+        <img 
+          src="https://github.com/CMPUT301F25haboob/haboob-events/blob/67aad7b62da49650506be26ea62e3e0b24e4df1e/Figma_pics/current_create_event.png" 
+          alt="Event Details Page" 
+          style="width: 150px; height: 300px; object-fit: cover;" 
+        />
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+Admin Stuff:
+<table>
+  <thead>
+    <tr>
+      <th style="padding: 10px; text-align: center; font-weight: bold;">Admin Panel</th>
+      <th style="padding: 10px; text-align: center; font-weight: bold;">View Posters</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: none; padding: 10px;">
+        <img 
+          src="https://github.com/CMPUT301F25haboob/haboob-events/blob/67aad7b62da49650506be26ea62e3e0b24e4df1e/Figma_pics/current_admin_panel.png" 
+          alt="Login Page" 
+          style="width: 150px; height: 300px; object-fit: cover;" 
+        />
+      </td>
+      <td style="border: none; padding: 10px;">
+        <img 
+          src="https://github.com/CMPUT301F25haboob/haboob-events/blob/67aad7b62da49650506be26ea62e3e0b24e4df1e/Figma_pics/current_view_posters.png" 
+          alt="Viewing Events Main Page" 
+          style="width: 150px; height: 300px; object-fit: cover;" 
+        />
+      </td>
+    </tr>
+  </tbody>
+</table>
