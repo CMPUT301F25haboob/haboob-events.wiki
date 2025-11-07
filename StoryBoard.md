@@ -12,7 +12,7 @@ Here is the general flow of the app, starting with the login page:
 _Note that clicking the settings gear brings you to the settings fragment_
 
 
-Here's the general flow of creating an event:
+### Here's the general flow of creating an event:
 | Creating Events | 
 |:-----------:|
 | ![Bottom](https://github.com/CMPUT301F25haboob/haboob-events/blob/main/Figma_pics/event_creation.png?raw=true) |
