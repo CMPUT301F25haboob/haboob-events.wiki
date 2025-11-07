@@ -21,7 +21,7 @@ Here's the flow of using an admin settings:
 |:-----------:|
 | ![Bottom](https://github.com/CMPUT301F25haboob/haboob-events/blob/main/Figma_pics/screenshot-2025-10-21_16-35-26.png?raw=true) |
 
-Here's our current progress:
+### Here's our current progress:
 
 Entrant Stuff:
 <table>
