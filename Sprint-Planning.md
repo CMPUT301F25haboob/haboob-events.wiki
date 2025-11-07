@@ -19,6 +19,6 @@
 | Spencer (slukey) | Created skeleton classes for constructor arguments (QRCode/Poster etc), implemented functionality of Organizers being able to create new events, designed and implemented fragments, small fixes with login and EventsList. | 
 | Owen | |
 | David (dtyrrell)| Created main fragment for entrant to view events, created adapter for image carousels in said fragment, created layout for joining the event after QR code scan. | 
-| Jeff (madjeffrey) | Created Class UML, Connected the Front end for the Admin to the Database to be able to show the Images and Events. US03.04.01, US03.06.01, wrote javaDocs for the Admin Classes |
+| Jeff (madjeffrey) | Created Class UML, Connected the Front end for the Admin to the Database to be able to show the Images and Events. US03.04.01, US03.06.01, wrote javaDocs for the Admin Classes, refactor story board with new images |
 | Dan | |
 | Jamie | |
