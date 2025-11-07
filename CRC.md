@@ -1,11 +1,11 @@
 # Main Models
 
 ## User
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
+| Responsibility | Collaborator |
+| :--- | :--- |
 | Has a Profile object that stores everything about the user including unique device id (by device)| Profile | // 01.07.01
 | can update or delete profile | Profile |
-| Can view events to join | EventsList | 
+| Can view events to join | Event |
 | Join/Leave a waitlist | Event |
 | Get notifications about events | TextNotification |
 | Can view all notifications recieved | NotificationList |
@@ -13,87 +13,96 @@
 | stores if user opted out of notifications, and store attribute | |
 | Store event registry history, regardless of if selected or not | Event |
 
+---
 
 ## Organizer
 - Super Class: User
 
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
+| Responsibility | Collaborator |
+| :--- | :--- |
 | Has a profile and can do whatever a regular user can do | User, Profile |
-| create a new event, and generate QR code | Event, EventsList, QRCode |
-| Manage their created events | Event |	
+| create a new event, and generate QR code | Event, QRCode |
+| Manage their created events | Event |
 | Can set/update poster for event | Poster |
-| View entrant signup location and list of selected entrants | Event | 
+| View entrant signup location and list of selected entrants | Event |
 | Send notifications to entrants (enrolled, cancelled, waiting, invited) | TextNotification, LotteryNotification, Event |
 | Select winners of lottery and cancel invite to entrants who were selected but not enrolled | Event |
-| View list of entrants who are invited | Event | 
-| View list of entrants who are on waitingList| Event | 
-| View list of entrants who cancelled invite (or invite was cancelled) | Event | 
+| View list of entrants who are invited | Event |
+| View list of entrants who are on waitingList| Event |
+| View list of entrants who cancelled invite (or invite was cancelled) | Event |
 | View list of entrants who are enrolled in event, export final list in CSV format | Event |
 
+---
 
 ## Administrator
 - Super Class: Organizer
 
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
+| Responsibility | Collaborator |
+| :--- | :--- |
 | Has a profile and can do everything a regular user can do | User, Profile |
 | Can manage and create events | Organizer |
-| view and remove events, profiles and images, organizer  | Event, Users, Posters, Organizers |	
+| view and remove events, profiles and images, organizer | Event, Users, Posters, Organizers |
 | review logs of all notifications | AllNotificationsList |
 
+---
 
-## ProfileFragment 
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
+## ProfileFragment
+| Responsibility | Collaborator |
+| :--- | :--- |
 | Store user device ID, username, email, optional phone number, geographical data, able to be deleted from database along with user | User | // 01.05.01
 
 ## Event
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Represents itself (criteria including geolocation requirements, dates and times, guidelines, current waiting list size and limit and selection process) formed by organizer, has enrollment period | Organizer |	
+| Responsibility | Collaborator |
+| :--- | :--- |
+| Represents itself (criteria including geolocation requirements, dates and times, guidelines, current waiting list size and limit and selection process) formed by organizer, has enrollment period | Organizer |
 | Attached to certain tags to filter by interests | Event |
 | Stores lists of users who signed up for the lottery/got selected/cancelled/enrolled | Event |
-| calls lottery selection on Event (pass in number of winners) who will have won lottery and updates InviteList | Event |
+| calls lottery selection on Event (pass in number of winners) who will have won lottery and updates lists | Event |
 | send notification to subset of EntrantList (waiting, invited, enrolled, cancelled, text or lottery notification) | Event, TextNotification |
 | stores a QR code | QRCode |
 | stores a poster image | Poster |
 | add a member who enrolled | Event |
-| stores a map if geolocation requirements need it | Map |
+| stores a map if geolocation requirements need it | GeoLocationMap |
+
+---
 
 ## GeoLocationMap
 | Responsibility | Collaborator |
-| -------------- | ------------ |
-| represent itself/ stores the Geo-location of entrants for an Event| Event |
+| :--- | :--- |
+| represent itself/ stores the Geo-location of entrants for an event | Event |
 
+---
 
 ## QRCode
 | Responsibility | Collaborator |
-| -------------- | ------------ |
+| :--- | :--- |
 | Represents self | Event |
 
+---
 
 ## Poster
 | Responsibility | Collaborator |
-| -------------- | ------------ |
+| :--- | :--- |
 | Represents itself (the db path for poster file), has the ability to be updated | Event |
 
+---
 
 ## TextNotification
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-|  Represents self (includes a message, event, sender, date and time) | Event | 
+| Responsibility | Collaborator |
+| :--- | :--- |
+| Represents self (includes a message, event, sender, date and time) | Event |
 
+---
 
 ## LotteryNotification
 - subclass of TextNotification
 
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
+| Responsibility | Collaborator |
+| :--- | :--- |
 | ability to call functions to accept or decline an event with buttons shown to user's notifications list| TextNotification, NotificationList, Event | // 01.05.02
-| Notify/modify lists that have changed with accepting/declining | Event | 	
+| Notify/modify lists that have changed with accepting/declining | Event |
 
-
+***
 # Object-List/Collection Classes
 
 ## ~~EntrantList~~ (Event class field)
@@ -108,36 +117,34 @@
 
 ## AllNotificationsList
 | Responsibility | Collaborator |
-| -------------- | ------------ |
-| Stores all notifications sent by organizers | TextNotification, Organizer, Entrant |
-| Administrator can see all notifications sent by all organizers | TextNotification, Organizer, Entrant, Administrator|
+| :--- | :--- |
+| Stores all notifications sent by organizers | TextNotification, Organizer, User |
+| Administrator can see all notifications sent by all organizers | TextNotification, Organizer, User, Administrator|
 
 
 ## NotificationList
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
+| Responsibility | Collaborator |
+| :--- | :--- |
 | Stores user's notifications | TextNotification, User |
-
-
 
 ***
 # Views
 
 ## EventViewerFragment
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
+| Responsibility | Collaborator |
+| :--- | :--- |
 | Appears when event is clicked from list | Event |
 | Displays all of its own information | Event |
 | Sign up/leave waitlist, display number of people/waitlist | Event | // 01.06.04, 01.06.02
 | Has button to display QR code for event, display wait list count | QRCode |
-| display of the map | Map |
+| display of the map | GeoLocationMap |
 
 ## EventListFragment
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Display a list of Events | EventList |
-| if clicked then changes to that EventFragment | EventFragment |
+| Responsibility | Collaborator |
+| :--- | :--- |
+| Display a list of Events | Event |
+| if clicked then changes to that EventFragment | EventViewerFragment |
 
 ## ~~UserFragment~~ (no longer exists)
 
-
+---
