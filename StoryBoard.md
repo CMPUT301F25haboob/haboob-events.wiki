@@ -9,10 +9,9 @@ Here is the general flow of the app, starting with the login page:
 | Login Page | Viewing Events |
 |:-----------:|:-----------:|
 | ![Bottom](https://github.com/CMPUT301F25haboob/haboob-events/blob/main/Figma_pics/entrant_1.png?raw=true) | ![Top](https://github.com/CMPUT301F25haboob/haboob-events/blob/main/Figma_pics/entrant_2.png?raw=true) |
-_Note that clicking the settings gear brings you to the settings fragment_
+_Note that clicking the settings gear brings you to the settings 
 
-
-### Here's the general flow of creating an event:
+Here's the general flow of creating an event:
 | Creating Events | 
 |:-----------:|
 | ![Bottom](https://github.com/CMPUT301F25haboob/haboob-events/blob/main/Figma_pics/event_creation.png?raw=true) |
@@ -156,7 +155,7 @@ Admin Stuff:
 </table>
 
 
-Here is the general flow of the app with how the app is currently looking and how it is expected to look in the future
+### Here is the general flow of the app with how the app is currently looking and how it is expected to look in the future
 
 | Login Page and Viewing Events |
 |:----------------------:|
