@@ -54,7 +54,7 @@
 | Represents itself (criteria including geolocation requirements, dates and times, guidelines, current waiting list size and limit and selection process) formed by organizer, has enrollment period | Organizer |	
 | Attached to certain tags to filter by interests | Event |
 | Stores lists of users who signed up for the lottery/got selected/cancelled/enrolled | Event |
-| calls lottery selection on WaitingList (pass in number of winners) who will have won lottery and updates InviteList | Event |
+| calls lottery selection on Event (pass in number of winners) who will have won lottery and updates InviteList | Event |
 | send notification to subset of EntrantList (waiting, invited, enrolled, cancelled, text or lottery notification) | Event, TextNotification |
 | stores a QR code | QRCode |
 | stores a poster image | Poster |
@@ -64,7 +64,7 @@
 ## GeoLocationMap
 | Responsibility | Collaborator |
 | -------------- | ------------ |
-| represent itself/ stores the Geo-location of entrants for an EntrantList | Event |
+| represent itself/ stores the Geo-location of entrants for an Event| Event |
 
 
 ## QRCode
@@ -90,7 +90,7 @@
 
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| ability to call functions to accept or decline an event with buttons shown to user's notifications list| TextNotification, NotificationList, Event, InviteList, EnrolledList, CancelledList, WaitingList | // 01.05.02
+| ability to call functions to accept or decline an event with buttons shown to user's notifications list| TextNotification, NotificationList, Event | // 01.05.02
 | Notify/modify lists that have changed with accepting/declining | Event | 	
 
 
@@ -126,7 +126,7 @@
 ## EventViewerFragment
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Appears when event is clicked from list | EventList |
+| Appears when event is clicked from list | Event |
 | Displays all of its own information | Event |
 | Sign up/leave waitlist, display number of people/waitlist | Event | // 01.06.04, 01.06.02
 | Has button to display QR code for event, display wait list count | QRCode |
