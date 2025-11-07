@@ -160,16 +160,17 @@ Here is the general flow of the app with how the app is currently looking and ho
 
 | Login Page and Viewing Events |
 |:----------------------:|
-| ![Bottom](https://github.com/CMPUT301F25haboob/haboob-events/blob/main/Figma_pics/2025-11-07-135727_hyprshot.png)|
+| ![Bottom](https://github.com/CMPUT301F25haboob/haboob-events/blob/dev/Figma_pics/2025-11-07-135727_hyprshot.png?raw=true)|
 
 
 
 Here's the general flow of creating an event:
 | Creating Events and Organizer views | 
 |:-----------:|
-| ![Bottom](https://github.com/CMPUT301F25haboob/haboob-events/blob/main/Figma_pics/2025-11-07-135621_hyprshot.png?raw=true) |
+| ![Bottom](https://github.com/CMPUT301F25haboob/haboob-events/blob/dev/Figma_pics/2025-11-07-135621_hyprshot.png?raw=true) |
 
 Here's the flow of using an admin settings:
 | Accessing admin settings | 
 |:-----------:|
-| ![Bottom](https://github.com/CMPUT301F25haboob/haboob-events/blob/main/Figma_pics/2025-11-07-135712_hyprshot.png?raw=true) |
+| ![Bottom](https://github.com/CMPUT301F25haboob/haboob-events/blob/dev/Figma_pics/2025-11-07-135712_hyprshot.png?raw=true) |
+
