@@ -158,18 +158,18 @@ Admin Stuff:
 
 Here is the general flow of the app with how the app is currently looking and how it is expected to look in the future
 
-| Login Page | Viewing Events |
-|:-----------:|:-----------:|
-| ![Bottom](https://github.com/CMPUT301F25haboob/haboob-events/blob/main/Figma_pics/entrant_1.png?raw=true) | ![Top](https://github.com/CMPUT301F25haboob/haboob-events/blob/main/Figma_pics/entrant_2.png?raw=true) |
-_Note that clicking the settings gear brings you to the settings fragment_
+| Login Page and Viewing Events |
+|:----------------------:|
+| ![Bottom](https://github.com/CMPUT301F25haboob/haboob-events/blob/main/Figma_pics/2025-11-07-135727_hyprshot.png)|
+
 
 
 Here's the general flow of creating an event:
-| Creating Events | 
+| Creating Events and Organizer views | 
 |:-----------:|
-| ![Bottom](https://github.com/CMPUT301F25haboob/haboob-events/blob/main/Figma_pics/event_creation.png?raw=true) |
+| ![Bottom](https://github.com/CMPUT301F25haboob/haboob-events/blob/main/Figma_pics/2025-11-07-135621_hyprshot.png?raw=true) |
 
 Here's the flow of using an admin settings:
 | Accessing admin settings | 
 |:-----------:|
-| ![Bottom](https://github.com/CMPUT301F25haboob/haboob-events/blob/main/Figma_pics/screenshot-2025-10-21_16-35-26.png?raw=true) |
+| ![Bottom](https://github.com/CMPUT301F25haboob/haboob-events/blob/main/Figma_pics/2025-11-07-135712_hyprshot.png?raw=true) |
