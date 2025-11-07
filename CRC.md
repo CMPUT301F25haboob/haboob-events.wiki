@@ -5,7 +5,7 @@
 | ------------- | ------------- |
 | Has a Profile object that stores everything about the user including unique device id (by device)| Profile | // 01.07.01
 | can update or delete profile | Profile |
-| Can view events to join | Event | 
+| Can view events to join | EventsList | 
 | Join/Leave a waitlist | Event |
 | Get notifications about events | TextNotification |
 | Can view all notifications recieved | NotificationList |
@@ -20,7 +20,7 @@
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Has a profile and can do whatever a regular user can do | User, Profile |
-| create a new event, and generate QR code | Event, QRCode |
+| create a new event, and generate QR code | Event, EventsList, QRCode |
 | Manage their created events | Event |	
 | Can set/update poster for event | Poster |
 | View entrant signup location and list of selected entrants | Event | 
