@@ -29,7 +29,7 @@
 | ------------- | ------------- |
 | Spencer (slukey) | Made the EventViewerFragment display dynamic data about the event not just hardcoded details, fixed the lottery sampler logic so that you can only sample once the end date has passed, allowed for resampling on organizer side, other small improvements |
 | Owen | |
-| David | |
+| David |Updated Buttons |
 | Jeff | |
 | Dan (dcdean) | Nothing. |
 
