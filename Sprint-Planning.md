@@ -19,7 +19,6 @@
 | Spencer (slukey) | Made organizers able to see their different lists for events (Waiting, Invited, Enrolled, Cancelled), able to export all enrolled entrant IDs as a CSV file, created methods to remove a user from a list/the db, small bug and logic fixes | 
 | Owen | Added new methods to EventsList class |
 | David (dtyrrell)|Updated image carousel/arrayAdapter logic to the new lists for enrolledEntrants and waitingEntrants, created firebase interactivity for leaving/joining events and waitlists, created comments + javadocs for entrant files, created searchbar and new fragment for browsing, searching and filtering waitlists.
-| 
 | Jeff (madjeffrey) | Created Class UML, Connected the Front end for the Admin to the Database to be able to show the Images and Events. US03.04.01, US03.06.01, wrote javaDocs for the Admin Classes, refactor story board with new images, testing for AdminView and transitions |
 | Dan (dcdean) | Implemented QR code functionality but was unable to test. Implemented lottery draw functionality - organizer can draw their lottery, and a new entrant will be drawn if one leaves. |
 | Jamie | |
