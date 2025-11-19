@@ -22,3 +22,13 @@
 | Jeff (madjeffrey) | Created Class UML, Connected the Front end for the Admin to the Database to be able to show the Images and Events. US03.04.01, US03.06.01, wrote javaDocs for the Admin Classes, refactor story board with new images, testing for AdminView and transitions |
 | Dan (dcdean) | Implemented QR code functionality but was unable to test. Implemented lottery draw functionality - organizer can draw their lottery, and a new entrant will be drawn if one leaves. |
 | Jamie | |
+
+
+## **Week 3**
+| Name and CCID  | Work Done |
+| ------------- | ------------- |
+| Spencer | |
+| Owen | |
+| David | |
+| Jeff | |
+| Dan | |
