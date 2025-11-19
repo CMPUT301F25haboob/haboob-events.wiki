@@ -16,7 +16,7 @@
 ## **Week 2**
 | Name and CCID  | Work Done |
 | ------------- | ------------- |
-| Spencer (slukey) | Created skeleton classes for constructor arguments (QRCode/Poster etc), implemented functionality of Organizers being able to create new events, designed and implemented fragments, small fixes with login and EventsList. | 
+| Spencer (slukey) | Made organizers able to see their different lists for events (Waiting, Invited, Enrolled, Cancelled), able to export all enrolled entrant IDs as a CSV file, created methods to remove a user from a list/the db, small bug and logic fixes | 
 | Owen | Added new methods to EventsList class |
 | David (dtyrrell)| Created main fragment for entrant to view events, created adapter for image carousels in said fragment, created layout for joining the event after QR code scan. | 
 | Jeff (madjeffrey) | Created Class UML, Connected the Front end for the Admin to the Database to be able to show the Images and Events. US03.04.01, US03.06.01, wrote javaDocs for the Admin Classes, refactor story board with new images, testing for AdminView and transitions |
@@ -27,7 +27,7 @@
 ## **Week 3**
 | Name and CCID  | Work Done |
 | ------------- | ------------- |
-| Spencer | |
+| Spencer (slukey) | Made the EventViewerFragment display dynamic data about the event not just hardcoded details, fixed the lottery sampler logic so that you can only sample once the end date has passed, allowed for resampling on organizer side, other small improvements |
 | Owen | |
 | David | |
 | Jeff | |
@@ -37,7 +37,7 @@
 ## **Week 4**
 | Name and CCID  | Work Done |
 | ------------- | ------------- |
-| Spencer | |
+| Spencer (slukey) | |
 | Owen | |
 | David | |
 | Jeff | |
