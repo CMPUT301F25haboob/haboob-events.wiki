@@ -32,3 +32,13 @@
 | David | |
 | Jeff | |
 | Dan | |
+
+
+## **Week 4**
+| Name and CCID  | Work Done |
+| ------------- | ------------- |
+| Spencer | |
+| Owen | |
+| David | |
+| Jeff | |
+| Dan | |
