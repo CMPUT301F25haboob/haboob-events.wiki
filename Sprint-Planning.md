@@ -39,7 +39,7 @@
 | ------------- | ------------- |
 | Spencer (slukey) | Finished working on resampling from the Entrant view, made some small fixes, started researching/implementing how to get a map into our app. |
 | Owen (ogenge) | Nothing |
-| David (dtyrrell) | |
+| David (dtyrrell) | Implemented logic for clicking on a notification. When a notification is clicked, it now takes you to the event page and setButtons() and checkUserStatus() changes the buttons to reflect the current user status (enrolled, in waitlist, invited, cancelled). |
 | Jeff (madjeffrey) | |
 | Dan (dcdean) | First and last name can no longer contain numbers. User must enter a valid email. These changes were made to both registration and profile updating.<br> Deleting a profile will now propagate through all events and delete the users device id from all lists.<br> Added event history. Note: I want to move the button to the EntrantMainFragment view if possible (maybe).<br> Fixed the “Open Waitlists” search mechanism to correctly navigate to the event fragment when an item is clicked. A user can now properly accept their event invitation from the “My Waitlist” carousel. Button hiding and navigation improvements also have been made.<br> Added some QOL for when a user is invited to an event:<br> If a user is in a waiting list and gets an invitation, they event will move to the front of their “My Waitlist” carousel and show a red dot in the top left corner, indicating a change in status.<br> Started adding the ability for users to decline their invitation. Buttons and UI are implemented. Logic still needs to be finished |
 
