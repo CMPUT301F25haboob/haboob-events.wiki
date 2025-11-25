@@ -37,7 +37,7 @@
 ## **Week 4**
 | Name and CCID  | Work Done |
 | ------------- | ------------- |
-| Spencer (slukey) | |
+| Spencer (slukey) | Finished working on resampling from the Entrant view, made some small fixes, started researching/implementing how to get a map into our app. |
 | Owen (ogenge) |  |
 | David | |
 | Jeff | |
