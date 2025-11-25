@@ -30,7 +30,7 @@
 | Spencer (slukey) | Made the EventViewerFragment display dynamic data about the event not just hardcoded details, fixed the lottery sampler logic so that you can only sample once the end date has passed, allowed for resampling on organizer side, other small improvements |
 | Owen (ogenge) | I built the full notification system, implementing the Notification class, NotificationManager, and integrating notifications throughout the entrant UI. I added features that notify users when they win or lose lotteries or join/leave waitlists. I finished the week by adding a mute-notifications toggle and ensuring all notification flows worked smoothly.|
 | David (dtyrrell) |Updated Buttons in EventViewerFragment, reviewed and merged Owen's notifications work into Dev|
-| Jeff (madjeffrey) | |
+| Jeff (madjeffrey) | Worked on showing all the users for the admin. US-03.05.01, then being able to delete any user from the database. The admin is able to see the details of the user ie its profile |
 | Dan (dcdean) | Nothing. |
 
 
@@ -40,7 +40,7 @@
 | Spencer (slukey) | Finished working on resampling from the Entrant view, made some small fixes, started researching/implementing how to get a map into our app. |
 | Owen (ogenge) | Nothing |
 | David (dtyrrell) | Implemented logic for clicking on a notification. When a notification is clicked, it now takes you to the event page and setButtons() and checkUserStatus() changes the buttons to reflect the current user status (enrolled, in waitlist, invited, cancelled). Also updates firebase to reflect button changes. |
-| Jeff (madjeffrey) | |
+| Jeff (madjeffrey) | Started on showing all notifications for the admin US-03.08.01 |
 | Dan (dcdean) | First and last name can no longer contain numbers. User must enter a valid email. These changes were made to both registration and profile updating.<br> Deleting a profile will now propagate through all events and delete the users device id from all lists.<br> Added event history. Note: I want to move the button to the EntrantMainFragment view if possible (maybe).<br> Fixed the “Open Waitlists” search mechanism to correctly navigate to the event fragment when an item is clicked. A user can now properly accept their event invitation from the “My Waitlist” carousel. Button hiding and navigation improvements also have been made.<br> Added some QOL for when a user is invited to an event:<br> If a user is in a waiting list and gets an invitation, they event will move to the front of their “My Waitlist” carousel and show a red dot in the top left corner, indicating a change in status.<br> Started adding the ability for users to decline their invitation. Buttons and UI are implemented. Logic still needs to be finished |
 
 
