@@ -49,6 +49,6 @@
 | ------------- | ------------- |
 | Spencer (slukey) |  |
 | Owen (ogenge) |  |
-| David (dtyrrell) | |
+| David (dtyrrell) |Updated filtering so we can now filter waitlists by our preset tags - US 01.01.04 — Filter events, created MockFirebaseTests to test onCompleteListeners, correctly saving/setting Event attributes, and handling edge cases like empty events.|
 | Jeff (madjeffrey) | |
 | Dan (dcdean) | |
