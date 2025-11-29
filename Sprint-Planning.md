@@ -51,4 +51,4 @@
 | Owen (ogenge) |  |
 | David (dtyrrell) |Updated filtering so we can now filter waitlists by our preset tags - US 01.01.04 — Filter events, created MockFirebaseTests to test onCompleteListeners, correctly saving/setting Event attributes, and handling edge cases like empty events, and more. Updated leaving event button with “are you sure” popup dialog, Updated toasts for joining event(accepting invite), leaving event, declining invitation, joining waitlist, leaving waitlist, Updated user status when enrolled in events.|
 | Jeff (madjeffrey) | |
-| Dan (dcdean) | |
+| Dan (dcdean) | Added functionality to the “Decline Invitation” button (completed US 01.05.03 - User Registration Decline). Made some UI improvements on the the entrant side regarding displayed events, etc. |
