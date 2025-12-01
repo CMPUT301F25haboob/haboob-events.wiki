@@ -1,29 +1,34 @@
 # Main Models
 
-## User
+## User (abstract)
 | Responsibility | Collaborator |
 | :--- | :--- |
 | Has a Profile object that stores everything about the user including unique device id (by device)| Profile | // 01.07.01
-| can update or delete profile | Profile |
-| Can view events to join | Event |
-| Join/Leave a waitlist | Event |
-| Get notifications about events | TextNotification |
-| Can view all notifications recieved | NotificationList |
-| Can accept/decline lottery invites for events | LotteryNotification |
-| stores if user opted out of notifications, and store attribute | |
-| Store event registry history, regardless of if selected or not | Event |
+
 
 ---
+
+## Entrant
+| Responsibility | Collaborator |
+| :--- | :--- |
+| Has a Profile object that stores everything about the user including unique device id (by device)| Profile | // 01.07.01
+| Can view events to join | Event |
+| Join/Leave a waitlist | Event |
+| Get notifications about events | Notification |
+| Can view all notifications recieved | |
+| Can accept/decline lottery invites for events | |
+| stores if user opted out of notifications, and store attribute | |
+| Store event registry history, regardless of if selected or not | |
 
 ## Organizer
 - Super Class: User
 
 | Responsibility | Collaborator |
 | :--- | :--- |
-| Has a profile and can do whatever a regular user can do | User, Profile |
-| create a new event, and generate QR code | Event, QRCode |
-| Manage their created events | Event |
+| Can create new events, and generate QR codes | Event, QRCode |
+| Can manage their created events | Event |
 | Can set/update poster for event | Poster |
+| Can set certain tags for the event | PresetTags |
 | View entrant signup location and list of selected entrants | Event |
 | Send notifications to entrants (enrolled, cancelled, waiting, invited) | TextNotification, LotteryNotification, Event |
 | Select winners of lottery and cancel invite to entrants who were selected but not enrolled | Event |
@@ -35,7 +40,7 @@
 ---
 
 ## Administrator
-- Super Class: Organizer
+- Super Class: User
 
 | Responsibility | Collaborator |
 | :--- | :--- |
