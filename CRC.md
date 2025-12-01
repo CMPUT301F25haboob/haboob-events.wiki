@@ -10,6 +10,7 @@
 
 ## Entrant
 - Super Class: User
+
 | Responsibility | Collaborator |
 | :--- | :--- |
 | Has a Profile object that stores everything about the user including unique device id (by device)| Profile | // 01.07.01
